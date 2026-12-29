@@ -48,16 +48,16 @@ function Sidebar({ collapsed, currentView, onNavigate }) {
 
     { id: 'perfil', label: 'Mi Perfil', icon: User },
     // { id: 'TablaAvisos', label: 'TablaAvisos', icon: FileText },
-    { 
-      id: 'Catalogos', label: 'Catalogos', icon: BookSearch,
-      subItems: [
-        { id: "cat_usuarios", label: "Usuarios" },
-        { id: "cat_mercancia", label: "Mercancia" },
-        { id: "cat_tincidencia", label: "Tipo de Incidencia" },
-        { id: "cat_marcaafect", label: "Marca Afectada" },
-        { id: "cat_submarcafec", label: "Submarca Afectada" },
-      ],
-    },
+    // { 
+    //   id: 'Catalogos', label: 'Catalogos', icon: BookSearch,
+    //   subItems: [
+    //     { id: "cat_usuarios", label: "Usuarios" },
+    //     { id: "cat_mercancia", label: "Mercancia" },
+    //     { id: "cat_tincidencia", label: "Tipo de Incidencia" },
+    //     { id: "cat_marcaafect", label: "Marca Afectada" },
+    //     { id: "cat_submarcafec", label: "Submarca Afectada" },
+    //   ],
+    // },
 
   ];
 
@@ -72,11 +72,11 @@ function Sidebar({ collapsed, currentView, onNavigate }) {
                 SIA
               </div>
               <span className="font-extrabold text-white text-sm tracking-wide">
-                AVISOS FOLIO SIA 
+                AVISOS SIREM SIA 
               </span>
             </div>
             <p className="text-[9px] text-amber-200/90 font-semibold tracking-tight uppercase mt-1 leading-tight text-center">
-              SISTEMA DE AVISOS FOLIO
+              SISTEMA DE AVISOS SIREM
             </p>
           </div>
         ) : (

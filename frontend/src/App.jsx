@@ -210,7 +210,7 @@ function App() {
             <Dashboard onNavigate={navigateTo} userData={userData} />
           )}
 
-          {route.view === 'modulo01' && (
+          {/* {route.view === 'modulo01' && (
             <Modulo01 
               token={token}
               onBack={() => navigateTo('dashboard')} 
@@ -223,7 +223,7 @@ function App() {
               onBack={() => navigateTo('dashboard')} 
             /> 
 
-          )}
+          )} */}
         
 
           {route.view === 'avisos' && (
